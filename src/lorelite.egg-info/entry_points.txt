@@ -1,0 +1,2 @@
+[console_scripts]
+lorelite = lorelite.run:main
