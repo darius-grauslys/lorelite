@@ -36990,6 +36990,46 @@
     "9549": {
       "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Stone-Singer.md",
       "index": "3.2"
+    },
+    "9550": {
+      "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Stone-Singer.md",
+      "index": "4"
+    },
+    "9551": {
+      "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Stone-Singer.md",
+      "index": "4.1"
+    },
+    "9552": {
+      "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Stone-Singer.md",
+      "index": "4.2"
+    },
+    "9553": {
+      "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Kael_Stonehand.md",
+      "index": "1"
+    },
+    "9554": {
+      "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Kael_Stonehand.md",
+      "index": "2"
+    },
+    "9555": {
+      "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Kael_Stonehand.md",
+      "index": "2.1"
+    },
+    "9556": {
+      "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Kael_Stonehand.md",
+      "index": "2.2"
+    },
+    "9557": {
+      "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Kael_Stonehand.md",
+      "index": "3"
+    },
+    "9558": {
+      "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Kael_Stonehand.md",
+      "index": "3.1"
+    },
+    "9559": {
+      "file": "/home/shalidor/Projects/LoreLite/docs/world/characters/Kael_Stonehand.md",
+      "index": "3.2"
     }
   },
   "files": {
@@ -41364,6 +41404,65 @@
           "out_links": [
             9542,
             9456
+          ]
+        },
+        {
+          "index": "2.2",
+          "in_links": [],
+          "out_links": []
+        },
+        {
+          "index": "3",
+          "in_links": [],
+          "out_links": []
+        },
+        {
+          "index": "3.1",
+          "in_links": [],
+          "out_links": []
+        },
+        {
+          "index": "3.2",
+          "in_links": [],
+          "out_links": []
+        },
+        {
+          "index": "4",
+          "in_links": [],
+          "out_links": []
+        },
+        {
+          "index": "4.1",
+          "in_links": [],
+          "out_links": [
+            9542
+          ]
+        },
+        {
+          "index": "4.2",
+          "in_links": [],
+          "out_links": []
+        }
+      ]
+    },
+    "/home/shalidor/Projects/LoreLite/docs/world/characters/Kael_Stonehand.md": {
+      "sections": [
+        {
+          "index": "1",
+          "in_links": [],
+          "out_links": []
+        },
+        {
+          "index": "2",
+          "in_links": [],
+          "out_links": []
+        },
+        {
+          "index": "2.1",
+          "in_links": [],
+          "out_links": [
+            8084,
+            5074
           ]
         },
         {

@@ -48516,3 +48516,123 @@ Step Timelines (JSON):
       "Aethelari": "## Political Developments\nThe Aethelari enter their first recorded decade as a scattered but culturally coherent species. City-states in the Verdant_Hollows begin to formalize their governance, establishing councils of elders who negotiate trade and border disputes. Nomadic bands across the Ashen_Wastes fringe maintain their traditional kinship structures, serving as a mobile buffer between the settled populations and the harsher terminator-zone frontiers. No single Aethelari polity yet claims supremacy; instead, a loose ne
 ... [100580 more chars]
 2026-06-02 23:23:02,397 [INFO] httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 23:23:27,734 [INFO] lorelite.llm: LLM RESPONSE batch=1 chars=0 (streamed above)
+2026-06-02 23:23:27,743 [INFO] lorelite.tools.speclite: TOOL speclite_get(file='docs/world/history/WORLD_SCHEMA.md', index='7.2')
+2026-06-02 23:23:27,891 [INFO] lorelite.tools.speclite: TOOL speclite_get -> 73 chars
+2026-06-02 23:23:27,896 [INFO] lorelite.llm: LLM PROMPT  batch=1 messages=4 total_chars=103893
+2026-06-02 23:23:27,896 [INFO] lorelite.llm:   [SYSTEM] You are the Timeline Merger Agent for LoreLite.
+
+Your task is to merge the provided step timelines into a single coherent narrative block covering the year range given in the user prompt.
+
+Instructions:
+- Follow chronological ordering — produce one interval subsection per step.
+- Each interval must have:
+  - A **Species** subsection with a child subsection per species, citing the species file at docs/world/species/<SPECIES>.md.
+  - A **Characters** subsection with a child subsection per active character, citing the character file at docs/world/characters/<NAME>.md.
+  - An **Events** subsection listing natural and unnatural events.
+- Resolve contradictions between character, species, and event sub-phases (e.g., if a flood is described in events but omitted in a species narrative, reconcile 
+... [1640 more chars]
+2026-06-02 23:23:27,896 [INFO] lorelite.llm:   [HUMAN] Merge the following 4 step timelines into a single coherent narrative block for years 0-40.
+
+Step Timelines (JSON):
+[
+  {
+    "year_start": 0,
+    "year_end": 10,
+    "character_additions": [],
+    "character_deaths": [],
+    "species_narratives": {
+      "Aethelari": "## Political Developments\nThe Aethelari enter their first recorded decade as a scattered but culturally coherent species. City-states in the Verdant_Hollows begin to formalize their governance, establishing councils of elders who negotiate trade and border disputes. Nomadic bands across the Ashen_Wastes fringe maintain their traditional kinship structures, serving as a mobile buffer between the settled populations and the harsher terminator-zone frontiers. No single Aethelari polity yet claims supremacy; instead, a loose ne
+... [100580 more chars]
+2026-06-02 23:23:27,897 [INFO] lorelite.llm:   [AI] 
+2026-06-02 23:23:27,897 [INFO] lorelite.llm:   [TOOL] {
+  "error": "Cited file not found: docs/world/history/WORLD_SCHEMA.md"
+}
+2026-06-02 23:23:29,250 [INFO] httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 23:25:09,310 [INFO] lorelite.llm: LLM RESPONSE batch=1 chars=80378 (streamed above)
+2026-06-02 23:25:09,312 [INFO] lorelite.llm: Building LLM: model=qwen/qwen3.6-flash temp=0.00 base_url=https://openrouter.ai/api/v1 max_tokens=16384 timeout=300s
+2026-06-02 23:25:09,315 [INFO] lorelite.llm: LLM PROMPT  batch=1 messages=1 total_chars=80772
+2026-06-02 23:25:09,315 [INFO] lorelite.llm:   [HUMAN] The following text is an AI agent's merged timeline narrative. Extract the merged markdown content and return it as a JSON object with a single key "merged_content" whose value is the complete merged markdown string.
+
+If the text is already valid JSON containing "merged_content", echo it exactly. If the JSON is embedded in prose or code fences, extract only the JSON object.
+
+Agent response:
+# 1. Overview
+
+Aethelgard's first century (Years 0–40) establishes the foundational civilizations of its five species. The Aethelari, Kethari, Vaelari, Sylvari, and Lithari each develop their distinctive cultures, technologies, and political structures while maintaining varying degrees of isolation or trade. Unnatural phenomena—reality interruptions marked by gravitational anomalies, magnetic reversals,
+... [79972 more chars]
+2026-06-02 23:25:11,133 [INFO] httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 23:27:43,094 [INFO] lorelite.llm: LLM RESPONSE batch=1 chars=79570 (streamed above)
+2026-06-02 23:27:43,096 [WARNING] lorelite.nodes.timeline_merge: Phase 4 JSON parse failed (attempt 1/3): Unterminated string starting at: line 2 column 21 (char 22) — retrying in 8s
+2026-06-02 23:27:51,104 [INFO] lorelite.llm: Building LLM: model=qwen/qwen3.6-flash temp=0.70 base_url=https://openrouter.ai/api/v1 max_tokens=16384 timeout=300s
+2026-06-02 23:27:51,124 [INFO] lorelite.llm: LLM PROMPT  batch=1 messages=2 total_chars=103820
+2026-06-02 23:27:51,125 [INFO] lorelite.llm:   [SYSTEM] You are the Timeline Merger Agent for LoreLite.
+
+Your task is to merge the provided step timelines into a single coherent narrative block covering the year range given in the user prompt.
+
+Instructions:
+- Follow chronological ordering — produce one interval subsection per step.
+- Each interval must have:
+  - A **Species** subsection with a child subsection per species, citing the species file at docs/world/species/<SPECIES>.md.
+  - A **Characters** subsection with a child subsection per active character, citing the character file at docs/world/characters/<NAME>.md.
+  - An **Events** subsection listing natural and unnatural events.
+- Resolve contradictions between character, species, and event sub-phases (e.g., if a flood is described in events but omitted in a species narrative, reconcile 
+... [1640 more chars]
+2026-06-02 23:27:51,125 [INFO] lorelite.llm:   [HUMAN] Merge the following 4 step timelines into a single coherent narrative block for years 0-40.
+
+Step Timelines (JSON):
+[
+  {
+    "year_start": 0,
+    "year_end": 10,
+    "character_additions": [],
+    "character_deaths": [],
+    "species_narratives": {
+      "Aethelari": "## Political Developments\nThe Aethelari enter their first recorded decade as a scattered but culturally coherent species. City-states in the Verdant_Hollows begin to formalize their governance, establishing councils of elders who negotiate trade and border disputes. Nomadic bands across the Ashen_Wastes fringe maintain their traditional kinship structures, serving as a mobile buffer between the settled populations and the harsher terminator-zone frontiers. No single Aethelari polity yet claims supremacy; instead, a loose ne
+... [100580 more chars]
+2026-06-02 23:27:53,714 [INFO] httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 23:27:54,823 [INFO] lorelite.llm: LLM RESPONSE batch=1 chars=0 (streamed above)
+2026-06-02 23:27:54,829 [INFO] lorelite.tools.speclite: TOOL speclite_get(file='docs/world/schema/WORLD_SCHEMA.md', index='7.2')
+2026-06-02 23:27:54,929 [INFO] lorelite.tools.speclite: TOOL speclite_get -> 72 chars
+2026-06-02 23:27:54,937 [INFO] lorelite.llm: LLM PROMPT  batch=1 messages=4 total_chars=103892
+2026-06-02 23:27:54,938 [INFO] lorelite.llm:   [SYSTEM] You are the Timeline Merger Agent for LoreLite.
+
+Your task is to merge the provided step timelines into a single coherent narrative block covering the year range given in the user prompt.
+
+Instructions:
+- Follow chronological ordering — produce one interval subsection per step.
+- Each interval must have:
+  - A **Species** subsection with a child subsection per species, citing the species file at docs/world/species/<SPECIES>.md.
+  - A **Characters** subsection with a child subsection per active character, citing the character file at docs/world/characters/<NAME>.md.
+  - An **Events** subsection listing natural and unnatural events.
+- Resolve contradictions between character, species, and event sub-phases (e.g., if a flood is described in events but omitted in a species narrative, reconcile 
+... [1640 more chars]
+2026-06-02 23:27:54,938 [INFO] lorelite.llm:   [HUMAN] Merge the following 4 step timelines into a single coherent narrative block for years 0-40.
+
+Step Timelines (JSON):
+[
+  {
+    "year_start": 0,
+    "year_end": 10,
+    "character_additions": [],
+    "character_deaths": [],
+    "species_narratives": {
+      "Aethelari": "## Political Developments\nThe Aethelari enter their first recorded decade as a scattered but culturally coherent species. City-states in the Verdant_Hollows begin to formalize their governance, establishing councils of elders who negotiate trade and border disputes. Nomadic bands across the Ashen_Wastes fringe maintain their traditional kinship structures, serving as a mobile buffer between the settled populations and the harsher terminator-zone frontiers. No single Aethelari polity yet claims supremacy; instead, a loose ne
+... [100580 more chars]
+2026-06-02 23:27:54,939 [INFO] lorelite.llm:   [AI] 
+2026-06-02 23:27:54,941 [INFO] lorelite.llm:   [TOOL] {
+  "error": "Cited file not found: docs/world/schema/WORLD_SCHEMA.md"
+}
+2026-06-02 23:27:56,194 [INFO] httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 23:30:30,047 [INFO] lorelite.llm: LLM RESPONSE batch=1 chars=80617 (streamed above)
+2026-06-02 23:30:30,049 [INFO] lorelite.llm: LLM PROMPT  batch=1 messages=1 total_chars=81011
+2026-06-02 23:30:30,049 [INFO] lorelite.llm:   [HUMAN] The following text is an AI agent's merged timeline narrative. Extract the merged markdown content and return it as a JSON object with a single key "merged_content" whose value is the complete merged markdown string.
+
+If the text is already valid JSON containing "merged_content", echo it exactly. If the JSON is embedded in prose or code fences, extract only the JSON object.
+
+Agent response:
+```json
+{
+  "merged_content": "# 1. Overview\n\nThe years 0-40 mark Aethelgard's foundational era, as five species establish their civilizations along the terminator line. The Aethelari consolidate city-states, the Kethari form a thalassocracy, the Vaelari master metallurgy, the Sylvari cultivate canopy cities, and the Lithari thrive in subterranean isolation. Periodic reality interruptions at sites lik
+... [80211 more chars]
+2026-06-02 23:30:31,848 [INFO] httpx: HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
